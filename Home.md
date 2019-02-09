@@ -11,8 +11,9 @@
 #### Forums
 * [r/Cuckquean | REDDIT](https://www.reddit.com/r/cuckquean/new/)
 #### Tweets
-* [#cuckqueaning](https://twitter.com/hashtag/cuckqueaning?lang=en)
-* [#cuckcake](https://twitter.com/hashtag/cuckcake?src=hash&lang=en)
+* [#cuckquean](https://twitter.com/hashtag/cuckquean)
+* [#cuckqueaning](https://twitter.com/hashtag/cuckqueaning)
+* [#cuckcake](https://twitter.com/hashtag/cuckcake)
 ### Old
 #### Forums
 * [r/Cuckold | REDDIT](https://www.reddit.com/r/cuckold/new/)
