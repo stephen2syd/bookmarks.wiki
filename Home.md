@@ -17,3 +17,6 @@
 ## Classifieds
 * [Doublelist](https://doublelist.com/city/sydney/)
 * [Locanto](https://sydney.locanto.com.au/Casual-Encounters/207/)
+
+## Pic posts
+* [BDSMLR](https://bdsmlr.com/)
