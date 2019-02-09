@@ -10,6 +10,8 @@
 * [Life of a Cuckquean | WIXSITE](https://lifeofacuckquean.wixsite.com/lifeofacuckquean/)
 #### Forums
 * [r/Cuckquean | REDDIT](https://www.reddit.com/r/cuckquean/new/)
+#### Reddit Queans
+* [u/Pokeywife](https://www.reddit.com/user/Pokeywife)
 #### Tweets
 * [#cuckquean](https://twitter.com/hashtag/cuckquean)
 * [#cuckqueaning](https://twitter.com/hashtag/cuckqueaning)
