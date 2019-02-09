@@ -12,6 +12,7 @@
 * [r/Cuckquean | REDDIT](https://www.reddit.com/r/cuckquean/new/)
 #### Reddit Queans
 * [u/Pokeywife](https://www.reddit.com/user/Pokeywife)
+* [u/Lovingwife6969](https://www.reddit.com/user/Lovingwife6969)
 #### Tweets
 * [#cuckquean](https://twitter.com/hashtag/cuckquean)
 * [#cuckqueaning](https://twitter.com/hashtag/cuckqueaning)
