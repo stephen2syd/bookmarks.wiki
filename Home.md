@@ -20,6 +20,7 @@
 ### Old
 #### Forums
 * [r/Cuckold | REDDIT](https://www.reddit.com/r/cuckold/new/)
+* [CuckoldFart](https://cuckoldfart.com/)
 
 ## Classifieds
 * [Doublelist](https://doublelist.com/city/sydney/)
