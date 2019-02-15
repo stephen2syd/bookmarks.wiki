@@ -8,6 +8,7 @@
 #### Writings
 * [Quean writings | WORDPRESS](https://queanwritings.wordpress.com/)
 * [Life of a Cuckquean | WIXSITE](https://lifeofacuckquean.wixsite.com/lifeofacuckquean/)
+* [guestbookgossip](https://guestbookgossip.com/)
 #### Forums
 * [r/Cuckquean | REDDIT](https://www.reddit.com/r/cuckquean/new/)
 #### Reddit Queans
