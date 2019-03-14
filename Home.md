@@ -10,7 +10,7 @@
 * [Life of a Cuckquean | WIXSITE](https://lifeofacuckquean.wixsite.com/lifeofacuckquean/)
 * [guestbookgossip](https://guestbookgossip.com/)
 #### Forums
-* [r/Cuckquean | REDDIT](https://www.reddit.com/r/cuckquean/new/)
+* [cuckquean | REDDUP](https://www.reddup.co/r/cuckquean+CuckqueanCommunity+hothusband+Cuckqueen+FuckMyHusband+cuckqueanvidz+CuckqueanCaptions+CuckqueanPregnancy+CuckqueanPlay+FuckMyHusband)
 #### Reddit Queans
 * [u/Pokeywife](https://www.reddit.com/user/Pokeywife)
 * [u/Lovingwife6969](https://www.reddit.com/user/Lovingwife6969)
