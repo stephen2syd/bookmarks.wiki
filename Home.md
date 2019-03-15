@@ -20,7 +20,7 @@
 * [#cuckcake](https://twitter.com/hashtag/cuckcake)
 ### Old
 #### Forums
-* [r/Cuckold | REDDIT](https://www.reddit.com/r/cuckold/new/)
+* [Cuckold | REDDUP](https://www.reddup.co/r/cuckold+CuckoldCommunity+hotwife+Cuckqueen+FuckMyWife+cuckoldvidz+CuckoldCaptions+CuckoldPregnancy+CuckoldPlay)
 * [CuckoldFart](https://cuckoldfart.com/)
 
 ## Classifieds
