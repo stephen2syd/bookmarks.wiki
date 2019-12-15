@@ -27,6 +27,7 @@
 * [Doublelist](https://doublelist.com/city/sydney/)
 * [Locanto](https://sydney.locanto.com.au/Casual-Encounters/207/)
 * [ChaosAds](https://sydney.chaosads-australia.com/category/64/)
+* [RedHotPie](https://redhotpie.com.au/)
 
 ## Pic posts
 * [BDSMLR](https://bdsmlr.com/)
