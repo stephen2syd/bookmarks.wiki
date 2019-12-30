@@ -31,11 +31,3 @@
 
 ## Pic posts
 * [BDSMLR](https://bdsmlr.com/)
-
-+61452648135
-
-0435434665
-
-0401537712 happywifehappylife
-
-4_8_0_0_0_1_2_2_3
